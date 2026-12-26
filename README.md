@@ -14,16 +14,18 @@ source is private; this repo only carries the release zips.
    release under **Releases** on this repo).
    Windows may say it "protected your PC": choose **More info**, then **Run anyway**.
    It finds Hollow Knight through Steam (if it can't, it asks you once for the game folder),
-   installs BepInEx 5.4.23.5 and the mod into the game folder, makes a
-   **Hollow Knight (Hallownest Log)** shortcut on your desktop, tells the setup page it is done, and
+   installs BepInEx 5.4.23.5 and the mod into the game folder, tells the setup page it is done, and
    starts the game.
-3. Keep Tailscale running while you play. If it is off, the launcher says so and starts the game
-   anyway; your posts go out the next time you play with Tailscale on. If it says to finish the
-   setup page, open your link again and do the steps left.
+3. Keep Tailscale running while you play. If it is off, you can still play; your posts go out once
+   it is on again while you play. If the installer says to finish the setup page, open your link
+   again and do the steps left.
 
-From then on, start the game from that shortcut. Each time, it checks this repo for a newer
-release, installs it, starts the companion in the background, and starts Hollow Knight through Steam.
-The companion closes itself about 10 minutes after you quit, once your session recap is sent.
+From then on, **just start Hollow Knight the way you always do**, from Steam or anywhere else. The
+mod starts its companion in the background, with no window. While you play, the companion looks for
+a newer release here and installs it; your next start of the game uses it. The companion closes itself about 10 minutes after you quit, once your session recap is sent.
+
+**Installed v0.1.0?** Start the game once more from the **Hollow Knight (Hallownest Log)** shortcut
+it made, which gets the newest release. After that you can delete the shortcut.
 
 ## What it does and doesn't touch
 
@@ -35,7 +37,7 @@ The companion closes itself about 10 minutes after you quit, once your session r
 
 ## Uninstall
 
-- Delete `BepInEx\plugins\HallownestLog\` in the game folder, the desktop shortcut, and
-  `%LOCALAPPDATA%\hallownest-log`.
+- Delete `BepInEx\plugins\HallownestLog\` in the game folder, `%LOCALAPPDATA%\hallownest-log`, and
+  the desktop shortcut if v0.1.0 made you one.
 - To remove BepInEx too: delete `winhttp.dll`, `doorstop_config.ini`, `changelog.txt` and
   `BepInEx\` from the game folder.
